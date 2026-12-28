@@ -1,0 +1,7 @@
+// The only place that holds the display name.
+APP_DISPLAY_NAME = Rawly
+APP_BUNDLE_ID = app.rawly.editor
+MARKETING_VERSION = 0.1.0
+CURRENT_PROJECT_VERSION = 1
+// Local.xcconfig is not in Git. It sets DEVELOPMENT_TEAM and may override APP_BUNDLE_ID.
+#include? "Local.xcconfig"

@@ -1,0 +1,29 @@
+/* Rawly: neutral dark gray like the editor, yellow for what is active, and the colors of the icon. */
+* { box-sizing: border-box; margin: 0; padding: 0 }
+html, body { background: transparent }
+body { font: 500 22px/1.3 "SF Pro", "SF Pro Text", -apple-system, sans-serif; color: #f4f4f2; -webkit-font-smoothing: antialiased }
+main { width: 1300px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px }
+section { background: #242426; border-radius: 28px; height: 590px; position: relative; overflow: hidden }
+h2 { font: 700 44px/1.15 "SF Pro", "SF Pro Display", -apple-system, sans-serif; letter-spacing: -.015em; padding: 34px 36px 0 }
+p { font-size: 27px; line-height: 1.3; padding: 10px 36px 0; color: #c4c4c8; text-wrap: balance }
+.stage { position: absolute; left: 36px; right: 36px; top: 200px; bottom: 36px }
+.wide { grid-column: span 2; height: 510px }
+.wide h2 { width: 480px; font-size: 56px; padding: 120px 0 0 48px } .wide p { width: 470px; font-size: 32px; padding: 16px 0 0 48px }
+.wide .stage { left: 540px; right: 0; top: 0; bottom: 0 }
+.glow { background: linear-gradient(135deg, #4f78dc, #e96f68 58%, #f4b95e) } .glow p { color: #fff }
+.photo { background: url(photo.svg) center / cover; border-radius: 14px; overflow: hidden; position: relative }
+.stage.photo { position: absolute }
+.fill { position: absolute; inset: 0 }
+.chip { background: #48484c; border-radius: 99px; padding: 8px 18px; font-size: 20px; white-space: nowrap } .chip.on { background: #ffc61a; color: #1c1c1e; font-weight: 600 }
+.slider { display: grid; gap: 13px } .slider div { display: flex; justify-content: space-between } .slider span { color: #98989d }
+.track { height: 6px; border-radius: 3px; background: #48484c; position: relative; display: block !important }
+.track i { position: absolute; height: 6px; border-radius: 3px; background: #ffc61a } .track b { position: absolute; top: -9px; width: 24px; height: 24px; border-radius: 50%; background: #fff; transform: translateX(-12px) }
+.corner { position: absolute; width: 34px; height: 34px; border: solid #fff; border-width: 0 }
+.small { grid-column: span 2; height: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px 18px; padding: 38px 36px }
+.small > div { display: grid; grid-template-columns: 64px 1fr; column-gap: 16px; align-items: center; white-space: nowrap }
+.small svg { grid-row: span 2; width: 64px; height: 64px; padding: 14px; border-radius: 16px; background: #3a3a3d; fill: none; stroke: #ffc61a; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round }
+.small b { font-size: 25px; line-height: 1.15; align-self: end } .small small { font-size: 20px; color: #b4b4b9; align-self: start }
+.phones { display: flex; justify-content: center; gap: 34px; padding: 60px 0 0; grid-column: span 2 }
+.phones img { width: 340px; border-radius: 52px; box-shadow: 0 0 0 9px #0c0c0d, 0 0 0 11px #55555a, 0 30px 60px #0008; display: block }
+.steps { grid-template-columns: repeat(3, 1fr) } .steps section { height: 300px } .steps h2 { font-size: 34px } .steps p { font-size: 24px }
+.num { position: absolute; right: 30px; bottom: 6px; font: 800 120px/1 "SF Pro Display", -apple-system, sans-serif; background: linear-gradient(#4f78dc, #e96f68, #f4b95e); -webkit-background-clip: text; color: transparent }
